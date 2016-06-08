@@ -57,6 +57,27 @@
     <a href="https://jsfiddle.net/dhanya_kr/tex4hnwo/">js undefined vs not defined</a>
   </div>
   <div>
+    <a href="https://jsfiddle.net/dhanya_kr/2xdwo8eb/">event delegation</a>
+  </div>
+  <div>
+    <a href=""></a>
+  </div>
+  <div>
+    <a href=""></a>
+  </div>
+  <div>
+    <a href=""></a>
+  </div>
+  <div>
+    <a href=""></a>
+  </div>
+  <div>
+    <a href=""></a>
+  </div>
+  <div>
+    <a href=""></a>
+  </div>
+  <div>
     <a href=""></a>
   </div>
 </div>
