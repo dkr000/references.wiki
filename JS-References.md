@@ -60,10 +60,10 @@
     <a href="https://jsfiddle.net/dhanya_kr/2xdwo8eb/">event delegation</a>
   </div>
   <div>
-    <a href=""></a>
+    <a href="https://jsfiddle.net/dhanya_kr/8nb3h5zo/">call + apply + bind</a>
   </div>
   <div>
-    <a href=""></a>
+    <a href="https://jsfiddle.net/dhanya_kr/jffhod97/">this scope</a>
   </div>
   <div>
     <a href=""></a>
