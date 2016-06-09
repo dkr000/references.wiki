@@ -66,7 +66,7 @@
     <a href="https://jsfiddle.net/dhanya_kr/jffhod97/">this scope</a>
   </div>
   <div>
-    <a href=""></a>
+    <a href="https://jsfiddle.net/dhanya_kr/cshgejeq/">filter, map, reduce</a>
   </div>
   <div>
     <a href=""></a>
