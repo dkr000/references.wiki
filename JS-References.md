@@ -1,11 +1,11 @@
 Javascript Basics## 
-1. * [js undefined vs not defined](https://jsfiddle.net/dhanya_kr/tex4hnwo/)
-1. * [event delegation](https://jsfiddle.net/dhanya_kr/2xdwo8eb/)
-1. * [call + apply + bind](https://jsfiddle.net/dhanya_kr/8nb3h5zo/)
-1. * [this scope](https://jsfiddle.net/dhanya_kr/jffhod97/)
-1. * [filter, map, reduce](https://jsfiddle.net/dhanya_kr/cshgejeq)
-1. * [ajax](https://jsfiddle.net/dhanya_kr/nsLjkeaq/)
-1. * [objects + inheritance](https://jsfiddle.net/dhanya_kr/rgqej2ts/)
+1. [js undefined vs not defined](https://jsfiddle.net/dhanya_kr/tex4hnwo/)
+1. [event delegation](https://jsfiddle.net/dhanya_kr/2xdwo8eb/)
+1. [call + apply + bind](https://jsfiddle.net/dhanya_kr/8nb3h5zo/)
+1. [this scope](https://jsfiddle.net/dhanya_kr/jffhod97/)
+1. [filter, map, reduce](https://jsfiddle.net/dhanya_kr/cshgejeq)
+1. [ajax](https://jsfiddle.net/dhanya_kr/nsLjkeaq/)
+1. [objects + inheritance](https://jsfiddle.net/dhanya_kr/rgqej2ts/)
 
 Javascript General questions## 
 1. [If we have a JavaScript associative array](https://jsfiddle.net/dhanya_kr/ej6cbyta/)
