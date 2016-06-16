@@ -72,7 +72,7 @@
     <a href="https://jsfiddle.net/dhanya_kr/nsLjkeaq/">ajax</a>
   </div>
   <div>
-    <a href=""></a>
+    <a href="https://jsfiddle.net/dhanya_kr/rgqej2ts/">objects + inheritance</a>
   </div>
   <div>
     <a href=""></a>
