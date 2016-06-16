@@ -74,10 +74,195 @@
   <div>
     <a href="https://jsfiddle.net/dhanya_kr/rgqej2ts/">objects + inheritance</a>
   </div>
+  <h2>Algorithms--</h2>
+  <div>
+    <a href="https://jsfiddle.net/dhanya_kr/umf38g6o/">frizzbuzz</a>
+  </div>
+  <div>
+    <a href=""></a>
+  </div>
   <div>
     <a href=""></a>
   </div>
   <div>
     <a href=""></a>
   </div>
+  <div>
+    <a href=""></a>
+  </div>
+  <div>
+    <a href=""></a>
+  </div>
+  <div>
+    <a href=""></a>
+  </div>
+  <div>
+    <a href=""></a>
+  </div>
+  <div>
+    <a href=""></a>
+  </div>
+  <div>
+    <a href=""></a>
+  </div>
+  <div>
+    <a href=""></a>
+  </div>
+  <div>
+    <a href=""></a>
+  </div>
+  <div>
+    <a href=""></a>
+  </div>
+  <div>
+    <a href=""></a>
+  </div>
+  <div>
+    <a href=""></a>
+  </div>
+  <div>
+    <a href=""></a>
+  </div>
+  <div>
+    <a href=""></a>
+  </div>
+  <div>
+    <a href=""></a>
+  </div>
+  <div>
+    <a href=""></a>
+  </div>
+  <div>
+    <a href=""></a>
+  </div>
+  <div>
+    <a href=""></a>
+  </div>
+  <div>
+    <a href=""></a>
+  </div>
+  <div>
+    <a href=""></a>
+  </div>
+  <div>
+    <a href=""></a>
+  </div>
+  <div>
+    <a href=""></a>
+  </div>
+  <div>
+    <a href=""></a>
+  </div>
+  <div>
+    <a href=""></a>
+  </div>
+  <div>
+    <a href=""></a>
+  </div>
+  <div>
+    <a href=""></a>
+  </div>
+  <div>
+    <a href=""></a>
+  </div>
+  <div>
+    <a href=""></a>
+  </div>
+  <div>
+    <a href=""></a>
+  </div>
+  <div>
+    <a href=""></a>
+  </div>
+  <div>
+    <a href=""></a>
+  </div>
+  <div>
+    <a href=""></a>
+  </div>
+  <div>
+    <a href=""></a>
+  </div>
+  <div>
+    <a href=""></a>
+  </div>
+  <div>
+    <a href=""></a>
+  </div>
+  <div>
+    <a href=""></a>
+  </div>
+  <div>
+    <a href=""></a>
+  </div>
+  <div>
+    <a href=""></a>
+  </div>
+  <div>
+    <a href=""></a>
+  </div>
+  <div>
+    <a href=""></a>
+  </div>
+  <div>
+    <a href=""></a>
+  </div>
+  <div>
+    <a href=""></a>
+  </div>
+  <div>
+    <a href=""></a>
+  </div>
+  <div>
+    <a href=""></a>
+  </div>
+  <div>
+    <a href=""></a>
+  </div>
+  <div>
+    <a href=""></a>
+  </div>
+  <div>
+    <a href=""></a>
+  </div>
+  <div>
+    <a href=""></a>
+  </div>
+  <div>
+    <a href=""></a>
+  </div>
+  <div>
+    <a href=""></a>
+  </div>
+  <div>
+    <a href=""></a>
+  </div>
+  <div>
+    <a href=""></a>
+  </div>
+  <div>
+    <a href=""></a>
+  </div>
+  <div>
+    <a href=""></a>
+  </div>
+  <div>
+    <a href=""></a>
+  </div>
+  <div>
+    <a href=""></a>
+  </div>
+  <div>
+    <a href=""></a>
+  </div>
+  <div>
+    <a href=""></a>
+  </div>
+  <div>
+    <a href=""></a>
+  </div>
+  <div>
+    <a href=""></a>
+  </div>
+
 </div>
