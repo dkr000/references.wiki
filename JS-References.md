@@ -1,4 +1,5 @@
-Javascript Basics## 
+Javascript Basics##   
+
 1. [js undefined vs not defined](https://jsfiddle.net/dhanya_kr/tex4hnwo/)  
 
 1. [event delegation](https://jsfiddle.net/dhanya_kr/2xdwo8eb/)  
@@ -14,7 +15,8 @@ Javascript Basics##
 1. [objects + inheritance](https://jsfiddle.net/dhanya_kr/rgqej2ts/)
 
 
-Javascript General questions## 
+Javascript General questions##   
+
 1. [If we have a JavaScript associative array](https://jsfiddle.net/dhanya_kr/ej6cbyta/)  
 
 1. [What is the instanceof operator in JavaScript? What would be the output of the code below?]  (https://jsfiddle.net/dhanya_kr/gnk4r1ea/)  
@@ -49,10 +51,12 @@ Javascript General questions##
 
 1. [What will be the output of the code below?](https://jsfiddle.net/dhanya_kr/k8h3f4zt/2/)  
 
-Algorithms--## 
+Algorithms--##  
+
 1. [frizzbuzz](https://jsfiddle.net/dhanya_kr/umf38g6o/) 
  
 1. [Fibonacci](https://jsfiddle.net/dhanya_kr/tb1hmkzx/)   
 
-Coding Challenge## 
+Coding Challenge##   
+
 1. [connect-four](https://jsfiddle.net/dhanya_kr/cvf2dxkc/5/)  
