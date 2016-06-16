@@ -1,5 +1,27 @@
 <div>
   <div>
+    <a href="https://jsfiddle.net/dhanya_kr/tex4hnwo/">js undefined vs not defined</a>
+  </div>
+  <div>
+    <a href="https://jsfiddle.net/dhanya_kr/2xdwo8eb/">event delegation</a>
+  </div>
+  <div>
+    <a href="https://jsfiddle.net/dhanya_kr/8nb3h5zo/">call + apply + bind</a>
+  </div>
+  <div>
+    <a href="https://jsfiddle.net/dhanya_kr/jffhod97/">this scope</a>
+  </div>
+  <div>
+    <a href="https://jsfiddle.net/dhanya_kr/cshgejeq/">filter, map, reduce</a>
+  </div>
+  <div>
+    <a href="https://jsfiddle.net/dhanya_kr/nsLjkeaq/">ajax</a>
+  </div>
+  <div>
+    <a href="https://jsfiddle.net/dhanya_kr/rgqej2ts/">objects + inheritance</a>
+  </div>
+
+  <div>
     <a href="https://jsfiddle.net/dhanya_kr/cvf2dxkc/5/">connect-four</a>
   </div>
   <div>
@@ -52,27 +74,6 @@
   </div>
   <div>
     <a href="https://jsfiddle.net/dhanya_kr/k8h3f4zt/2/">What will be the output of the code below?</a>
-  </div>
-  <div>
-    <a href="https://jsfiddle.net/dhanya_kr/tex4hnwo/">js undefined vs not defined</a>
-  </div>
-  <div>
-    <a href="https://jsfiddle.net/dhanya_kr/2xdwo8eb/">event delegation</a>
-  </div>
-  <div>
-    <a href="https://jsfiddle.net/dhanya_kr/8nb3h5zo/">call + apply + bind</a>
-  </div>
-  <div>
-    <a href="https://jsfiddle.net/dhanya_kr/jffhod97/">this scope</a>
-  </div>
-  <div>
-    <a href="https://jsfiddle.net/dhanya_kr/cshgejeq/">filter, map, reduce</a>
-  </div>
-  <div>
-    <a href="https://jsfiddle.net/dhanya_kr/nsLjkeaq/">ajax</a>
-  </div>
-  <div>
-    <a href="https://jsfiddle.net/dhanya_kr/rgqej2ts/">objects + inheritance</a>
   </div>
   <h2>Algorithms--</h2>
   <div>
