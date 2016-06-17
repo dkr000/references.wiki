@@ -5,6 +5,7 @@ Algorithms--##
 1. [Closure problems](https://jsfiddle.net/dhanya_kr/a6u52ama/)
 1. [Linear Sum - missing array element](https://jsfiddle.net/dhanya_kr/h6tvbofw/)
 1. [isPrime](https://jsfiddle.net/dhanya_kr/78d30k10/)
+1. [Prime Factors](https://jsfiddle.net/dhanya_kr/wprrq0ro/)
 
 Javascript Basics##   
 
