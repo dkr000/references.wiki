@@ -6,6 +6,12 @@ Algorithms--##
 1. [Linear Sum - missing array element](https://jsfiddle.net/dhanya_kr/h6tvbofw/)
 1. [isPrime](https://jsfiddle.net/dhanya_kr/78d30k10/)
 1. [Prime Factors](https://jsfiddle.net/dhanya_kr/wprrq0ro/)
+1. [Greatest Common Divisor](https://jsfiddle.net/dhanya_kr/evstxenc/)
+1. 
+1. 
+1. 
+1. 
+1. 
 
 Javascript Basics##   
 
