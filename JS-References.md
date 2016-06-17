@@ -8,10 +8,18 @@ Algorithms--##
 1. [Prime Factors](https://jsfiddle.net/dhanya_kr/wprrq0ro/)
 1. [Greatest Common Divisor](https://jsfiddle.net/dhanya_kr/evstxenc/)
 1. [remove Duplicate](https://jsfiddle.net/dhanya_kr/kw8wpbkr/)
+1. [merge two sorted array](https://jsfiddle.net/dhanya_kr/Lfo16Lsz/)
+1. [swap number without temp](https://jsfiddle.net/dhanya_kr/ons3qvrw/)
+1. [string reverse](https://jsfiddle.net/dhanya_kr/e3d0hmL3/)
 1. 
 1. 
 1. 
 1. 
+1. 
+1. 
+1. 
+1. 
+
 
 Javascript Basics##   
 
