@@ -7,7 +7,7 @@ Algorithms--##
 1. [isPrime](https://jsfiddle.net/dhanya_kr/78d30k10/)
 1. [Prime Factors](https://jsfiddle.net/dhanya_kr/wprrq0ro/)
 1. [Greatest Common Divisor](https://jsfiddle.net/dhanya_kr/evstxenc/)
-1. 
+1. [remove Duplicate](https://jsfiddle.net/dhanya_kr/kw8wpbkr/)
 1. 
 1. 
 1. 
