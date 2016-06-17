@@ -33,7 +33,7 @@ Algorithms--##
 1. [frizzbuzz](https://jsfiddle.net/dhanya_kr/umf38g6o/) 
 1. [Fibonacci](https://jsfiddle.net/dhanya_kr/tb1hmkzx/) 
 1. [Closure problems](https://jsfiddle.net/dhanya_kr/a6u52ama/)
-  
+1. [Linear Sum - missing array element](https://jsfiddle.net/dhanya_kr/h6tvbofw/)
 
 Coding Challenge##   
 
