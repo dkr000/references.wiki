@@ -1,54 +1,31 @@
 Javascript Basics##   
 
 1. [js undefined vs not defined](https://jsfiddle.net/dhanya_kr/tex4hnwo/)  
-
 1. [event delegation](https://jsfiddle.net/dhanya_kr/2xdwo8eb/)  
-
 1. [call + apply + bind](https://jsfiddle.net/dhanya_kr/8nb3h5zo/)  
-
 1. [this scope](https://jsfiddle.net/dhanya_kr/jffhod97/)  
-
 1. [filter, map, reduce](https://jsfiddle.net/dhanya_kr/cshgejeq) 
-
 1. [ajax](https://jsfiddle.net/dhanya_kr/nsLjkeaq/)  
-
 1. [objects + inheritance](https://jsfiddle.net/dhanya_kr/rgqej2ts/)
-
 
 Javascript General questions##   
 
 1. [If we have a JavaScript associative array](https://jsfiddle.net/dhanya_kr/ej6cbyta/)  
-
 1. [What is the instanceof operator in JavaScript? What would be the output of the code below?]  (https://jsfiddle.net/dhanya_kr/gnk4r1ea/)  
-
 1. [What will be the output of code below?](https://jsfiddle.net/dhanya_kr/9f67hk6t/)  
-
 1. [What is function hoisting in JavaScript?](https://jsfiddle.net/dhanya_kr/gkzmgaw7/)  
-
 1. [What is the difference between the function declarations below?](https://jsfiddle.net/dhanya_kr/3coruwze/)  
-
 1. [What will be the output of the code below?](https://jsfiddle.net/dhanya_kr/urghLekt/)  
-
 1. [What will be the output of the code below?](https://jsfiddle.net/dhanya_kr/q6tcj9s6/)  
-
 1. [What will be the output of the code below?](https://jsfiddle.net/dhanya_kr/f5mx2edy/)  
-
 1. [What will be the output of the code below?](https://jsfiddle.net/dhanya_kr/xfm6hkny/)  
-
 1. [What is undefined x 1 in JavaScript?](https://jsfiddle.net/dhanya_kr/gxx6mpg5/)  
-
 1. [What will be the output of the following code?](https://jsfiddle.net/dhanya_kr/kuLxu19t/)  
-
 1. [How do you check if an object is an array or not?](https://jsfiddle.net/dhanya_kr/5bumof4w/)  
-
 1. [How to empty an array in JavaScript ?](https://jsfiddle.net/dhanya_kr/5otmu2hw/)  
-
 1. [Write a mul function which will produce the following outputs when invoked:](https://jsfiddle.net/dhanya_kr/u7wmjuvo/1/)  
-
 1. [What is a “closure” in JavaScript? Provide an example](https://jsfiddle.net/dhanya_kr/8tf7epw6/1/)  
-
 1. [What is the drawback of creating true private methods in JavaScript?](https://jsfiddle.net/dhanya_kr/3oy51gmu/2/)  
-
 1. [What will be the output of the code below?](https://jsfiddle.net/dhanya_kr/k8h3f4zt/2/)  
 
 Algorithms--##  
