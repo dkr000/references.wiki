@@ -12,7 +12,7 @@ Algorithms--##
 1. [swap number without temp](https://jsfiddle.net/dhanya_kr/ons3qvrw/)
 1. [string reverse](https://jsfiddle.net/dhanya_kr/e3d0hmL3/)
 1. [reverse words](https://jsfiddle.net/dhanya_kr/ze0pr3yd/)
-1. 
+1. [reverse in place](https://jsfiddle.net/dhanya_kr/p9b3av6s/)
 1. 
 1. 
 1. 
