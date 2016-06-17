@@ -13,7 +13,7 @@ Algorithms--##
 1. [string reverse](https://jsfiddle.net/dhanya_kr/e3d0hmL3/)
 1. [reverse words](https://jsfiddle.net/dhanya_kr/ze0pr3yd/)
 1. [reverse in place](https://jsfiddle.net/dhanya_kr/p9b3av6s/)
-1. 
+1. [First non repeating char](https://jsfiddle.net/dhanya_kr/2k0dgmkh/)
 1. 
 1. 
 1. 
