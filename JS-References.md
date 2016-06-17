@@ -1,4 +1,12 @@
-[isPrime](https://jsfiddle.net/dhanya_kr/78d30k10/)Javascript Basics##   
+Algorithms--##  
+
+1. [frizzbuzz](https://jsfiddle.net/dhanya_kr/umf38g6o/) 
+1. [Fibonacci](https://jsfiddle.net/dhanya_kr/tb1hmkzx/) 
+1. [Closure problems](https://jsfiddle.net/dhanya_kr/a6u52ama/)
+1. [Linear Sum - missing array element](https://jsfiddle.net/dhanya_kr/h6tvbofw/)
+1. [isPrime](https://jsfiddle.net/dhanya_kr/78d30k10/)
+
+Javascript Basics##   
 
 1. [js undefined vs not defined](https://jsfiddle.net/dhanya_kr/tex4hnwo/)  
 1. [event delegation](https://jsfiddle.net/dhanya_kr/2xdwo8eb/)  
@@ -27,13 +35,6 @@ Javascript General questions##
 1. [What is a “closure” in JavaScript? Provide an example](https://jsfiddle.net/dhanya_kr/8tf7epw6/1/)  
 1. [What is the drawback of creating true private methods in JavaScript?](https://jsfiddle.net/dhanya_kr/3oy51gmu/2/)  
 1. [What will be the output of the code below?](https://jsfiddle.net/dhanya_kr/k8h3f4zt/2/)  
-
-Algorithms--##  
-
-1. [frizzbuzz](https://jsfiddle.net/dhanya_kr/umf38g6o/) 
-1. [Fibonacci](https://jsfiddle.net/dhanya_kr/tb1hmkzx/) 
-1. [Closure problems](https://jsfiddle.net/dhanya_kr/a6u52ama/)
-1. [Linear Sum - missing array element](https://jsfiddle.net/dhanya_kr/h6tvbofw/)
 
 Coding Challenge##   
 
