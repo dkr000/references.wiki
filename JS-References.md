@@ -1,4 +1,4 @@
-Javascript Basics##   
+[isPrime](https://jsfiddle.net/dhanya_kr/78d30k10/)Javascript Basics##   
 
 1. [js undefined vs not defined](https://jsfiddle.net/dhanya_kr/tex4hnwo/)  
 1. [event delegation](https://jsfiddle.net/dhanya_kr/2xdwo8eb/)  
