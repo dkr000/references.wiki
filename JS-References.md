@@ -15,6 +15,18 @@ Algorithms--##
 1. [reverse in place](https://jsfiddle.net/dhanya_kr/p9b3av6s/)
 1. [First non repeating char](https://jsfiddle.net/dhanya_kr/2k0dgmkh/)
 1. [remove duplicate char](https://jsfiddle.net/dhanya_kr/hpr307xo/)
+1. [check palindrome](https://jsfiddle.net/dhanya_kr/2su0ky3f/)
+1. 
+1. 
+1. 
+1. 
+1. 
+1. 
+1. 
+1. 
+1. 
+1. 
+1. 
 1. 
 1. 
 1. 
