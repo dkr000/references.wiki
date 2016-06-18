@@ -16,7 +16,7 @@ Algorithms--##
 1. [First non repeating char](https://jsfiddle.net/dhanya_kr/2k0dgmkh/)
 1. [remove duplicate char](https://jsfiddle.net/dhanya_kr/hpr307xo/)
 1. [check palindrome](https://jsfiddle.net/dhanya_kr/2su0ky3f/)
-1. 
+1. [random between 5 to 7](https://jsfiddle.net/dhanya_kr/mmmzujjh/)
 1. 
 1. 
 1. 
