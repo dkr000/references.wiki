@@ -17,8 +17,8 @@ Algorithms--##
 1. [remove duplicate char](https://jsfiddle.net/dhanya_kr/hpr307xo/)
 1. [check palindrome](https://jsfiddle.net/dhanya_kr/2su0ky3f/)
 1. [random between 5 to 7](https://jsfiddle.net/dhanya_kr/mmmzujjh/)
-1. 
-1. 
+1. [missing number](https://jsfiddle.net/dhanya_kr/5hq8c5v8/)
+1. [Sum of two](https://jsfiddle.net/dhanya_kr/7op59qLr/)
 1. 
 1. 
 1. 
