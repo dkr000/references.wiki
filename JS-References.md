@@ -21,7 +21,7 @@ Algorithms--##
 1. [Sum of two](https://jsfiddle.net/dhanya_kr/7op59qLr/)
 1. [Largest Sum](https://jsfiddle.net/dhanya_kr/5LdLfjx5/)
 1. [Counting Zeros](https://jsfiddle.net/dhanya_kr/vzxh7cp1/)
-1. 
+1. [subString](https://jsfiddle.net/dhanya_kr/gv6k64sr/)
 1. 
 1. 
 1. 
