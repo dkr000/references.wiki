@@ -20,7 +20,7 @@ Algorithms--##
 1. [missing number](https://jsfiddle.net/dhanya_kr/5hq8c5v8/)
 1. [Sum of two](https://jsfiddle.net/dhanya_kr/7op59qLr/)
 1. [Largest Sum](https://jsfiddle.net/dhanya_kr/5LdLfjx5/)
-1. 
+1. [Counting Zeros](https://jsfiddle.net/dhanya_kr/vzxh7cp1/)
 1. 
 1. 
 1. 
