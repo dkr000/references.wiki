@@ -25,7 +25,7 @@ Algorithms--##
 1. [Permutations](https://jsfiddle.net/dhanya_kr/ksLqntxj/)
 1. [Square](https://jsfiddle.net/dhanya_kr/f2jzx9rx/)
 1. [word break problem](https://jsfiddle.net/dhanya_kr/msxv673w/)
-1. 
+1. [4sum](https://jsfiddle.net/dhanya_kr/md4vnt2d/)
 1. 
 1. 
 1. 
