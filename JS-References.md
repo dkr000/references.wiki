@@ -23,7 +23,7 @@ Algorithms--##
 1. [Counting Zeros](https://jsfiddle.net/dhanya_kr/vzxh7cp1/)
 1. [subString](https://jsfiddle.net/dhanya_kr/gv6k64sr/)
 1. [Permutations](https://jsfiddle.net/dhanya_kr/ksLqntxj/)
-1. 
+1. [Square](https://jsfiddle.net/dhanya_kr/f2jzx9rx/)
 1. 
 1. 
 1. 
