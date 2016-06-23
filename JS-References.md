@@ -28,7 +28,7 @@ Algorithms--##
 1. [4sum](https://jsfiddle.net/dhanya_kr/md4vnt2d/)
 1. [combinations](https://jsfiddle.net/dhanya_kr/frv46Lkz/)
 1. [Flatten json object](https://jsfiddle.net/dhanya_kr/qapo8rsy/)
-1. 
+1. [Sorting - explained](https://jsfiddle.net/dhanya_kr/ampuxpw2/)
 1. 
 1. 
 
