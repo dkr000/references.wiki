@@ -27,7 +27,7 @@ Algorithms--##
 1. [word break problem](https://jsfiddle.net/dhanya_kr/msxv673w/)
 1. [4sum](https://jsfiddle.net/dhanya_kr/md4vnt2d/)
 1. [combinations](https://jsfiddle.net/dhanya_kr/frv46Lkz/)
-1. 
+1. [Flatten json object](https://jsfiddle.net/dhanya_kr/qapo8rsy/)
 1. 
 1. 
 1. 
