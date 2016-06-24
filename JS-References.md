@@ -31,7 +31,7 @@ Algorithms--##
 1. [Sorting - explained](https://jsfiddle.net/dhanya_kr/ampuxpw2/)
 1. [square root with precision](https://jsfiddle.net/dhanya_kr/uoaeL9cm/)
 1. [isSudoku-valid](https://gist.github.com/0xsven/5cea8fc8c7e794554419)
-1. 
+1. [Construct Tree from given Inorder and Preorder traversals](https://jsfiddle.net/dhanya_kr/vgomzqt5/)
 1. 
 1. 
 1. 
