@@ -30,7 +30,7 @@ Algorithms--##
 1. [Flatten json object](https://jsfiddle.net/dhanya_kr/qapo8rsy/)
 1. [Sorting - explained](https://jsfiddle.net/dhanya_kr/ampuxpw2/)
 1. [square root with precision](https://jsfiddle.net/dhanya_kr/uoaeL9cm/)
-1. 
+1. [isSudoku-valid](https://gist.github.com/0xsven/5cea8fc8c7e794554419)
 1. 
 1. 
 1. 
