@@ -36,7 +36,7 @@ Algorithms--##
 1. [Generate A Weighted Random Number](https://jsfiddle.net/err3o4vn/)
 1. [maxNum](https://jsfiddle.net/7L1oLcgd/)
 1. [ Implementing the substring method ](https://jsfiddle.net/mb2ua28b/)
-1. 
+1. [Promise Implementation](https://jsfiddle.net/58cb392s/)
 1. 
 1. 
 1. 
