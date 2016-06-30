@@ -37,9 +37,9 @@ Algorithms--##
 1. [maxNum](https://jsfiddle.net/7L1oLcgd/)
 1. [ Implementing the substring method ](https://jsfiddle.net/mb2ua28b/)
 1. [Promise Implementation](https://jsfiddle.net/58cb392s/)
-1. 
-1. 
-1. 
+1. [isUnique](https://jsfiddle.net/dhanya_kr/23wso8d3/)
+1. [check permutations](https://jsfiddle.net/dhanya_kr/05dycLg5/)
+1. [urlify](https://jsfiddle.net/dhanya_kr/kLyLos8g/)
 1. 
 1. 
 1. 
