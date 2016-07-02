@@ -40,7 +40,7 @@ Algorithms--##
 1. [isUnique](https://jsfiddle.net/dhanya_kr/23wso8d3/)
 1. [check permutations](https://jsfiddle.net/dhanya_kr/05dycLg5/)
 1. [urlify](https://jsfiddle.net/dhanya_kr/kLyLos8g/)
-1. 
+1. [palindrome Permutation](https://jsfiddle.net/dhanya_kr/voe2k9gr/)
 1. 
 1. 
 1. 
