@@ -44,7 +44,7 @@ Algorithms--##
 1. [One Away](https://jsfiddle.net/dhanya_kr/w3uty856/)
 1. [String Compression](https://jsfiddle.net/dhanya_kr/bpr7cgzo/)
 1. [Rotate Matrix](https://jsfiddle.net/dhanya_kr/pemabk7z/)
-1. 
+1. [zero Matrix](https://jsfiddle.net/dhanya_kr/4z98yfpj/)
 1. 
 1. 
 1. 
