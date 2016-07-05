@@ -52,7 +52,7 @@ Algorithms--##
 1. [Partition - linked list](https://jsfiddle.net/dhanya_kr/3n5zce0q/)
 1. [Sum Lists](https://jsfiddle.net/dhanya_kr/d25Lnqxy/)
 1. [Palindrome - linkedlist](https://jsfiddle.net/dhanya_kr/mw8qrLvx/)
-1. 
+1. [Intersection - singly linked list](https://jsfiddle.net/dhanya_kr/2x2sgvak/)
 1. 
 1. 
 1. 
