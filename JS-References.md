@@ -51,7 +51,7 @@ Algorithms--##
 1. [Delete Middle Node](https://jsfiddle.net/dhanya_kr/2714g4j3/)
 1. [Partition - linked list](https://jsfiddle.net/dhanya_kr/3n5zce0q/)
 1. [Sum Lists](https://jsfiddle.net/dhanya_kr/d25Lnqxy/)
-1. 
+1. [Palindrome - linkedlist](https://jsfiddle.net/dhanya_kr/mw8qrLvx/)
 1. 
 1. 
 1. 
