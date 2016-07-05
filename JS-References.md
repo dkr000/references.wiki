@@ -48,7 +48,7 @@ Algorithms--##
 1. [String Rotation](https://jsfiddle.net/dhanya_kr/h1p5ued9/)
 1. [Remove Dups - unsorted linked list](https://jsfiddle.net/dhanya_kr/9qaq6mnq/)
 1. [Return Kth to Last](https://jsfiddle.net/dhanya_kr/jLjr2w0q/)
-1. 
+1. [Delete Middle Node](https://jsfiddle.net/dhanya_kr/2714g4j3/)
 1. 
 1. 
 1. 
