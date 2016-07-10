@@ -55,7 +55,7 @@ Algorithms--##
 1. [Intersection - singly linked list](https://jsfiddle.net/dhanya_kr/2x2sgvak/)
 1. [Loop Detection - circular linked list](https://jsfiddle.net/dhanya_kr/dL8foten/)
 1. [Stack min](https://jsfiddle.net/dhanya_kr/y18pskzL/)
-1. 
+1. [Stack of Plates](https://jsfiddle.net/dhanya_kr/xprdqnro/)
 1. 
 1. 
 1. 
