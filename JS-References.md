@@ -1,4 +1,4 @@
-Algorithms--##  
+[Sort Stack](https://jsfiddle.net/dhanya_kr/p7rn70uh/)Algorithms--##  
 
 1. [frizzbuzz](https://jsfiddle.net/dhanya_kr/umf38g6o/) 
 1. [Fibonacci](https://jsfiddle.net/dhanya_kr/tb1hmkzx/) 
@@ -63,7 +63,18 @@ Algorithms--##
 1. 
 1. 
 1. 
-
+1. 
+1. 
+1. 
+1. 
+1. 
+1. 
+1. 
+1. 
+1. 
+1. 
+1. 
+1. 
 
 Javascript Basics##   
 
