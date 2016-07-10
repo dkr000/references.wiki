@@ -56,7 +56,7 @@ Algorithms--##
 1. [Loop Detection - circular linked list](https://jsfiddle.net/dhanya_kr/dL8foten/)
 1. [Stack min](https://jsfiddle.net/dhanya_kr/y18pskzL/)
 1. [Stack of Plates](https://jsfiddle.net/dhanya_kr/xprdqnro/)
-1. 
+1. [Queue via Stacks](https://jsfiddle.net/dhanya_kr/eop7t24f/)
 1. 
 1. 
 1. 
