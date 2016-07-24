@@ -63,7 +63,7 @@ Algorithms--##
 1. [bit operations in JS](https://jsfiddle.net/dhanya_kr/y725aob8/)
 1. [Triple Step](https://jsfiddle.net/dhanya_kr/34L13xdm/)
 1. [Robot in a Grid](https://jsfiddle.net/dhanya_kr/tbhLr4f6/)
-1. 
+1. [Coins](https://jsfiddle.net/74cmkcox/)
 1. 
 1. 
 1. 
