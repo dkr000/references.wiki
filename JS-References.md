@@ -61,7 +61,7 @@ Algorithms--##
 1. [Animal Shelter](https://jsfiddle.net/dhanya_kr/n6qyn2zg/)
 1. [Insertion - bit manipulation](https://jsfiddle.net/dhanya_kr/w4eLvtg4/)
 1. [bit operations in JS](https://jsfiddle.net/dhanya_kr/y725aob8/)
-1. 
+1. [Triple Step](https://jsfiddle.net/dhanya_kr/34L13xdm/)
 1. 
 1. 
 1. 
