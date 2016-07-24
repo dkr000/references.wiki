@@ -62,7 +62,7 @@ Algorithms--##
 1. [Insertion - bit manipulation](https://jsfiddle.net/dhanya_kr/w4eLvtg4/)
 1. [bit operations in JS](https://jsfiddle.net/dhanya_kr/y725aob8/)
 1. [Triple Step](https://jsfiddle.net/dhanya_kr/34L13xdm/)
-1. 
+1. [Robot in a Grid](https://jsfiddle.net/dhanya_kr/tbhLr4f6/)
 1. 
 1. 
 1. 
