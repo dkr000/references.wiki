@@ -64,7 +64,7 @@ Algorithms--##
 1. [Triple Step](https://jsfiddle.net/dhanya_kr/34L13xdm/)
 1. [Robot in a Grid](https://jsfiddle.net/dhanya_kr/tbhLr4f6/)
 1. [Coins](https://jsfiddle.net/74cmkcox/)
-1. 
+1. [throllte + debounce](https://jsfiddle.net/asvg8Lg0/)
 1. 
 1. 
 1. 
