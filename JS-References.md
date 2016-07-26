@@ -66,7 +66,7 @@ Algorithms--##
 1. [Coins](https://jsfiddle.net/74cmkcox/)
 1. [throllte + debounce](https://jsfiddle.net/asvg8Lg0/)
 1. [debounce - implimentation](https://jsfiddle.net/dp3gec2r/)
-1. 
+1. [Check Balanced Parentheses](https://jsfiddle.net/dro0ddpq/)
 1. 
 1. 
 1. 
