@@ -68,7 +68,7 @@ Algorithms--##
 1. [debounce - implimentation](https://jsfiddle.net/dp3gec2r/)
 1. [Check Balanced Parentheses](https://jsfiddle.net/dro0ddpq/)
 1. [chemical symbols](https://jsfiddle.net/h16su4sw/)
-1. 
+1. [atoi](https://jsfiddle.net/dhanya_kr/rfkt7jve/)
 1. 
 1. 
 1. 
