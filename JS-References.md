@@ -71,7 +71,7 @@ Algorithms--##
 1. [atoi](https://jsfiddle.net/dhanya_kr/rfkt7jve/)
 1. [String with Spaces](https://jsfiddle.net/dhanya_kr/tj9rekwc/)
 1. [Merge Sort](https://jsfiddle.net/dhanya_kr/e0zbwduh/)
-1. 
+1. [quickSort](https://jsfiddle.net/dhanya_kr/L978qu9u/)
 1. 
 1. 
 1. 
