@@ -70,7 +70,7 @@ Algorithms--##
 1. [chemical symbols](https://jsfiddle.net/h16su4sw/)
 1. [atoi](https://jsfiddle.net/dhanya_kr/rfkt7jve/)
 1. [String with Spaces](https://jsfiddle.net/dhanya_kr/tj9rekwc/)
-1. 
+1. [Merge Sort](https://jsfiddle.net/dhanya_kr/e0zbwduh/)
 1. 
 1. 
 1. 
