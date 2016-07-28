@@ -69,6 +69,12 @@ Algorithms--##
 1. [Check Balanced Parentheses](https://jsfiddle.net/dro0ddpq/)
 1. [chemical symbols](https://jsfiddle.net/h16su4sw/)
 1. [atoi](https://jsfiddle.net/dhanya_kr/rfkt7jve/)
+1. [String with Spaces](https://jsfiddle.net/dhanya_kr/tj9rekwc/)
+1. 
+1. 
+1. 
+1. 
+1. 
 1. 
 1. 
 1. 
