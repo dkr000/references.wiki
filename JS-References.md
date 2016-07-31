@@ -73,7 +73,7 @@ Algorithms--##
 1. [Merge Sort](https://jsfiddle.net/dhanya_kr/e0zbwduh/)
 1. [quickSort](https://jsfiddle.net/dhanya_kr/L978qu9u/)
 1. [kth element in an array](https://jsfiddle.net/dhanya_kr/rpyufod1/)
-1. 
+1. [Hash a string](https://jsfiddle.net/dhanya_kr/x9v287v5/)
 1. 
 1. 
 1. 
