@@ -75,7 +75,7 @@ Algorithms--##
 1. [kth element in an array](https://jsfiddle.net/dhanya_kr/rpyufod1/)
 1. [Hash a string](https://jsfiddle.net/dhanya_kr/x9v287v5/)
 1. [oddManOut](https://jsfiddle.net/dhanya_kr/p4ts9hyz/)
-1. 
+1. [findApair](https://jsfiddle.net/dhanya_kr/80702s0u/1/)
 1. 
 1. 
 1. 
