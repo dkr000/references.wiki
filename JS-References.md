@@ -4,6 +4,7 @@ Algorithms--##
 1. [Merge Sort](https://jsfiddle.net/dhanya_kr/e0zbwduh/) 
 1. [quickSort](https://jsfiddle.net/dhanya_kr/L978qu9u/) 
 1. [merge two sorted array](https://jsfiddle.net/dhanya_kr/Lfo16Lsz/)
+1. [bubble sort](https://jsfiddle.net/dhanya_kr/sdjrg29u/)
 
 
 1. [frizzbuzz](https://jsfiddle.net/dhanya_kr/umf38g6o/)
