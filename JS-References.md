@@ -19,8 +19,9 @@ Algorithms--##
 1. [check palindrome](https://jsfiddle.net/dhanya_kr/2su0ky3f/)
 1. [Permutations](https://jsfiddle.net/dhanya_kr/ksLqntxj/)
 1. [combinations](https://jsfiddle.net/dhanya_kr/frv46Lkz/)
-1. [Multiply two integers](https://jsfiddle.net/hkkxa0x6/)
+1. [Multiply two integers](https://jsfiddle.net/hkkxa0x6/)   
 
+***
 1. [remove Duplicate in an Array](https://jsfiddle.net/dhanya_kr/kw8wpbkr/)
 1. [swap number without temp](https://jsfiddle.net/dhanya_kr/ons3qvrw/)
 1. [string reverse](https://jsfiddle.net/dhanya_kr/e3d0hmL3/)
@@ -38,8 +39,9 @@ Algorithms--##
 1. [4sum](https://jsfiddle.net/dhanya_kr/md4vnt2d/)
 1. [Flatten json object](https://jsfiddle.net/dhanya_kr/qapo8rsy/)
 1. [square root with precision](https://jsfiddle.net/dhanya_kr/uoaeL9cm/)
-1. [isSudoku-valid](https://gist.github.com/0xsven/5cea8fc8c7e794554419)
+1. [isSudoku-valid](https://gist.github.com/0xsven/5cea8fc8c7e794554419)   
 
+***
 1. [Generate A Weighted Random Number](https://jsfiddle.net/err3o4vn/)
 1. [maxNum](https://jsfiddle.net/7L1oLcgd/)
 1. [Implementing the substring method ](https://jsfiddle.net/mb2ua28b/)
@@ -51,8 +53,9 @@ Algorithms--##
 1. [String Compression](https://jsfiddle.net/dhanya_kr/bpr7cgzo/)
 1. [Rotate Matrix](https://jsfiddle.net/dhanya_kr/pemabk7z/)
 1. [zero Matrix](https://jsfiddle.net/dhanya_kr/4z98yfpj/)
-1. [String Rotation](https://jsfiddle.net/dhanya_kr/h1p5ued9/)
+1. [String Rotation](https://jsfiddle.net/dhanya_kr/h1p5ued9/)   
 
+***
 1. [Construct Tree from given Inorder and Preorder traversals](https://jsfiddle.net/dhanya_kr/vgomzqt5/)
 1. [Sort Stack](https://jsfiddle.net/dhanya_kr/p7rn70uh/)
 1. [Remove Dups - unsorted linked list](https://jsfiddle.net/dhanya_kr/9qaq6mnq/)
@@ -66,11 +69,13 @@ Algorithms--##
 1. [Stack min](https://jsfiddle.net/dhanya_kr/y18pskzL/)
 1. [Stack of Plates](https://jsfiddle.net/dhanya_kr/xprdqnro/)
 1. [Queue via Stacks](https://jsfiddle.net/dhanya_kr/eop7t24f/)
-1. [Animal Shelter](https://jsfiddle.net/dhanya_kr/n6qyn2zg/)
+1. [Animal Shelter](https://jsfiddle.net/dhanya_kr/n6qyn2zg/)   
 
+***
 1. [Insertion - bit manipulation](https://jsfiddle.net/dhanya_kr/w4eLvtg4/)
-1. [bit operations in JS](https://jsfiddle.net/dhanya_kr/y725aob8/)
+1. [bit operations in JS](https://jsfiddle.net/dhanya_kr/y725aob8/)   
 
+***
 1. [Triple Step](https://jsfiddle.net/dhanya_kr/34L13xdm/)
 1. [Robot in a Grid](https://jsfiddle.net/dhanya_kr/tbhLr4f6/)
 1. [Coins](https://jsfiddle.net/74cmkcox/)
@@ -97,8 +102,9 @@ Javascript Basics##
 1. [this scope](https://jsfiddle.net/dhanya_kr/jffhod97/)
 1. [filter, map, reduce](https://jsfiddle.net/dhanya_kr/cshgejeq)
 1. [ajax](https://jsfiddle.net/dhanya_kr/nsLjkeaq/)
-1. [objects + inheritance](https://jsfiddle.net/dhanya_kr/rgqej2ts/)
+1. [objects + inheritance](https://jsfiddle.net/dhanya_kr/rgqej2ts/)   
 
+***
 1. [throllte + debounce](https://jsfiddle.net/asvg8Lg0/)
 1. [debounce - implimentation](https://jsfiddle.net/dp3gec2r/)
 1. [Closure problems](https://jsfiddle.net/dhanya_kr/a6u52ama/)
