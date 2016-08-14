@@ -5,7 +5,7 @@ Algorithms--##
 1. [quickSort](https://jsfiddle.net/dhanya_kr/L978qu9u/) 
 1. [bubble sort](https://jsfiddle.net/dhanya_kr/sdjrg29u/)
 1. [insertion Sort](https://jsfiddle.net/dhanya_kr/zaauotzo/)
-
+1. [merge two sorted array](https://jsfiddle.net/dhanya_kr/Lfo16Lsz/)
 1. [frizzbuzz](https://jsfiddle.net/dhanya_kr/umf38g6o/)
 1. [Fibonacci](https://jsfiddle.net/dhanya_kr/tb1hmkzx/) 
 1. [Linear Sum - missing array element](https://jsfiddle.net/dhanya_kr/h6tvbofw/)
