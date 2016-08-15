@@ -22,6 +22,7 @@ Algorithms--##
 1. [Permutations](https://jsfiddle.net/dhanya_kr/ksLqntxj/)
 1. [combinations](https://jsfiddle.net/dhanya_kr/frv46Lkz/)
 1. [Multiply two integers](https://jsfiddle.net/hkkxa0x6/)   
+1. [minimum edit](https://jsfiddle.net/dhanya_kr/mk75za7v/)
 
 ***
 1. [remove Duplicate in an Array](https://jsfiddle.net/dhanya_kr/kw8wpbkr/)
