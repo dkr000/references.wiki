@@ -7,6 +7,7 @@ Algorithms--##
 1. [bubble sort](https://jsfiddle.net/dhanya_kr/sdjrg29u/)
 1. [insertion Sort](https://jsfiddle.net/dhanya_kr/zaauotzo/)
 1. [selectionSort](https://jsfiddle.net/dhanya_kr/u856cjpv/)
+1. [heapsort](https://jsfiddle.net/dhanya_kr/2vq6amqj/)
 1. [merge two sorted array](https://jsfiddle.net/dhanya_kr/Lfo16Lsz/)   
 
 ***
