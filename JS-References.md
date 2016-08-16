@@ -12,7 +12,8 @@ Algorithms--##
 
 ***
 
-1. [BST](https://jsfiddle.net/dhanya_kr/2pbypgpz/)   
+1. [BST](https://jsfiddle.net/dhanya_kr/2pbypgpz/)
+1. [BST- DFS](https://jsfiddle.net/dhanya_kr/chpz1smt/)   
 
 ***
 
