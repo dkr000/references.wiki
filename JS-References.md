@@ -72,7 +72,8 @@ Algorithms--##
 1. [Stack min](https://jsfiddle.net/dhanya_kr/y18pskzL/)
 1. [Stack of Plates](https://jsfiddle.net/dhanya_kr/xprdqnro/)
 1. [Queue via Stacks](https://jsfiddle.net/dhanya_kr/eop7t24f/)
-1. [Animal Shelter](https://jsfiddle.net/dhanya_kr/n6qyn2zg/)   
+1. [Animal Shelter](https://jsfiddle.net/dhanya_kr/n6qyn2zg/)
+1. [binary search on a sorted array](https://jsfiddle.net/dhanya_kr/zjo7daup/)   
 
 ***
 1. [Insertion - bit manipulation](https://jsfiddle.net/dhanya_kr/w4eLvtg4/)
