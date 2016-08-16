@@ -11,6 +11,11 @@ Algorithms--##
 1. [merge two sorted array](https://jsfiddle.net/dhanya_kr/Lfo16Lsz/)   
 
 ***
+
+1. [BST](https://jsfiddle.net/dhanya_kr/2pbypgpz/)   
+
+***
+
 1. [frizzbuzz](https://jsfiddle.net/dhanya_kr/umf38g6o/)
 1. [Fibonacci](https://jsfiddle.net/dhanya_kr/tb1hmkzx/) 
 1. [Linear Sum - missing array element](https://jsfiddle.net/dhanya_kr/h6tvbofw/)
