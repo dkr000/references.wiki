@@ -19,7 +19,7 @@ Algorithms--##
 1. [BST - serialization /deserialization](https://jsfiddle.net/83vvLp57/)
 1. [BT  - serialization /deserialization](https://jsfiddle.net/hvqj50a8/)
 1. [BST - Kth Smallest Element](https://jsfiddle.net/pn4cyteL/)
-1. 
+1. [BST Iterator](https://jsfiddle.net/dhanya_kr/v5jfLx07/)
 1. 
 1. 
 1. 
