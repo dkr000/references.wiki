@@ -30,6 +30,10 @@ Algorithms--##
 
 ***
 
+1. [minimum edit](https://jsfiddle.net/dhanya_kr/mk75za7v/)  
+
+***
+
 1. [frizzbuzz](https://jsfiddle.net/dhanya_kr/umf38g6o/)
 1. [Fibonacci](https://jsfiddle.net/dhanya_kr/tb1hmkzx/) 
 1. [Linear Sum - missing array element](https://jsfiddle.net/dhanya_kr/h6tvbofw/)
@@ -41,7 +45,6 @@ Algorithms--##
 1. [Permutations](https://jsfiddle.net/dhanya_kr/ksLqntxj/)
 1. [combinations](https://jsfiddle.net/dhanya_kr/frv46Lkz/)
 1. [Multiply two integers](https://jsfiddle.net/hkkxa0x6/)   
-1. [minimum edit](https://jsfiddle.net/dhanya_kr/mk75za7v/)
 1. [Perfect Squares](https://jsfiddle.net/dhanya_kr/jmgqw0yq/)
 
 ***
