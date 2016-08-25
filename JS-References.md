@@ -34,6 +34,7 @@ Algorithms--##
 1. [Reconstruct Itinerary](https://jsfiddle.net/dhanya_kr/fmewfqp6/)
 1. [Walls and Gates](https://jsfiddle.net/dhanya_kr/uwzLuLx8/)
 1. [ Number of Islands](https://jsfiddle.net/dhanya_kr/jf6afsmL/)
+1. [Shortest Distance from All Buildings](https://jsfiddle.net/dhanya_kr/tzdreyrc/)
 1. 
 1.   
 
