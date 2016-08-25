@@ -35,7 +35,10 @@ Algorithms--##
 1. [Walls and Gates](https://jsfiddle.net/dhanya_kr/uwzLuLx8/)
 1. [ Number of Islands](https://jsfiddle.net/dhanya_kr/jf6afsmL/)
 1. [Shortest Distance from All Buildings](https://jsfiddle.net/dhanya_kr/tzdreyrc/)
-1. 
+1. [Longest Increasing Path in a Matrix](https://jsfiddle.net/dhanya_kr/9evks2mf/)
+1.
+1.
+1.
 1.   
 
 ***
