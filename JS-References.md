@@ -23,6 +23,7 @@ Algorithms--##
 1. [BT - Longest Consecutive Sequence](https://jsfiddle.net/dhanya_kr/Lkn59b81/)
 1. [Closest BST Value](https://jsfiddle.net/dhanya_kr/3q2x1ukx/)
 1. [Closest BST Values](https://jsfiddle.net/dhanya_kr/zazypdzh/)
+1. [Construct Tree from given Inorder and Preorder traversals](https://jsfiddle.net/dhanya_kr/vgomzqt5/)
 1. 
 1. 
 1. 
@@ -106,7 +107,6 @@ Algorithms--##
 1. [String Rotation](https://jsfiddle.net/dhanya_kr/h1p5ued9/)   
 
 ***
-1. [Construct Tree from given Inorder and Preorder traversals](https://jsfiddle.net/dhanya_kr/vgomzqt5/)
 1. [Sort Stack](https://jsfiddle.net/dhanya_kr/p7rn70uh/)
 1. [Remove Dups - unsorted linked list](https://jsfiddle.net/dhanya_kr/9qaq6mnq/)
 1. [Return Kth to Last](https://jsfiddle.net/dhanya_kr/jLjr2w0q/)
