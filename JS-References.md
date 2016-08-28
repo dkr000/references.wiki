@@ -37,6 +37,11 @@ Algorithms--##
 1. [Shortest Distance from All Buildings](https://jsfiddle.net/dhanya_kr/tzdreyrc/)
 1. [Longest Increasing Path in a Matrix](https://jsfiddle.net/dhanya_kr/9evks2mf/) 
 1. [Number of Connected Components in an Undirected Graph](https://jsfiddle.net/dhanya_kr/kffag0be/) 
+1. [Graph Valid Tree](https://jsfiddle.net/dhanya_kr/p1dgk7s2/)
+1. 
+1. 
+1. 
+1. 
 1. 
 1. 
 1.   
