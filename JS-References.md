@@ -64,7 +64,7 @@ Algorithms--##
 1. [Plus One](https://jsfiddle.net/dhanya_kr/xmjy8smm/)
 1. [Game of Life](https://jsfiddle.net/dhanya_kr/ax5qd8pz/)
 1. [Insert Delete GetRandom O(1)](https://jsfiddle.net/dhanya_kr/b8yqyn9x/)
-1. 
+1. [Trapping Rain Water](https://jsfiddle.net/dhanya_kr/bLkmj98p/)
 1. 
 1. 
 1. 
