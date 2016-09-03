@@ -67,7 +67,7 @@ Algorithms--##
 1. [Trapping Rain Water](https://jsfiddle.net/dhanya_kr/bLkmj98p/)
 1. [Merge Intervals](https://jsfiddle.net/dhanya_kr/rw7dxuts/)
 1. [Longest Consecutive Sequence](https://jsfiddle.net/dhanya_kr/gdbdjbkc/)
-1. 
+1. [ Median of Two Sorted Arrays](https://jsfiddle.net/dhanya_kr/t0f1o0qc/)
 1. 
 1. 
 1.   
