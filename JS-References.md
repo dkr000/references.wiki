@@ -94,6 +94,7 @@ Algorithms--##
 1. [Square](https://jsfiddle.net/dhanya_kr/f2jzx9rx/)
 1. [word break problem](https://jsfiddle.net/dhanya_kr/msxv673w/)
 1. [4sum](https://jsfiddle.net/dhanya_kr/md4vnt2d/)
+1. [3Sum](https://jsfiddle.net/dhanya_kr/3a8zkqdz/)
 1. [3Sum Smaller](https://jsfiddle.net/dhanya_kr/fwqL53pc/)
 1. [Flatten json object](https://jsfiddle.net/dhanya_kr/qapo8rsy/)
 1. [square root with precision](https://jsfiddle.net/dhanya_kr/uoaeL9cm/)
