@@ -79,6 +79,11 @@ Algorithms--##
 1.   
 
 ***
+1. [4sum](https://jsfiddle.net/dhanya_kr/md4vnt2d/)
+1. [3Sum](https://jsfiddle.net/dhanya_kr/3a8zkqdz/)
+1. [3Sum Smaller](https://jsfiddle.net/dhanya_kr/fwqL53pc/)
+1. [Sum of two](https://jsfiddle.net/dhanya_kr/7op59qLr/)
+1. [Largest Sum](https://jsfiddle.net/dhanya_kr/5LdLfjx5/)
 1. [remove Duplicate in an Array](https://jsfiddle.net/dhanya_kr/kw8wpbkr/)
 1. [swap number without temp](https://jsfiddle.net/dhanya_kr/ons3qvrw/)
 1. [string reverse](https://jsfiddle.net/dhanya_kr/e3d0hmL3/)
@@ -87,15 +92,10 @@ Algorithms--##
 1. [First non repeating char](https://jsfiddle.net/dhanya_kr/2k0dgmkh/)
 1. [remove duplicate char from a String](https://jsfiddle.net/dhanya_kr/hpr307xo/)
 1. [random between 5 to 7](https://jsfiddle.net/dhanya_kr/mmmzujjh/)
-1. [Sum of two](https://jsfiddle.net/dhanya_kr/7op59qLr/)
-1. [Largest Sum](https://jsfiddle.net/dhanya_kr/5LdLfjx5/)
 1. [Counting Zeros](https://jsfiddle.net/dhanya_kr/vzxh7cp1/)
 1. [subString](https://jsfiddle.net/dhanya_kr/gv6k64sr/)
 1. [Square](https://jsfiddle.net/dhanya_kr/f2jzx9rx/)
 1. [word break problem](https://jsfiddle.net/dhanya_kr/msxv673w/)
-1. [4sum](https://jsfiddle.net/dhanya_kr/md4vnt2d/)
-1. [3Sum](https://jsfiddle.net/dhanya_kr/3a8zkqdz/)
-1. [3Sum Smaller](https://jsfiddle.net/dhanya_kr/fwqL53pc/)
 1. [Flatten json object](https://jsfiddle.net/dhanya_kr/qapo8rsy/)
 1. [square root with precision](https://jsfiddle.net/dhanya_kr/uoaeL9cm/)
 1. [isSudoku-valid](https://gist.github.com/0xsven/5cea8fc8c7e794554419)   
