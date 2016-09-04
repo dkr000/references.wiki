@@ -69,7 +69,7 @@ Algorithms--##
 1. [Longest Consecutive Sequence](https://jsfiddle.net/dhanya_kr/gdbdjbkc/)
 1. [Median of Two Sorted Arrays](https://jsfiddle.net/dhanya_kr/t0f1o0qc/)
 1. [Summary Ranges](https://jsfiddle.net/dhanya_kr/zp7aq0x4/)
-1. 
+1. [Missing Ranges](https://jsfiddle.net/dhanya_kr/qtzov3ur/)
 1. 
 1. 
 1. 
