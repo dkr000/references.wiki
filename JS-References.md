@@ -98,7 +98,12 @@ Algorithms--##
 1. [word break problem](https://jsfiddle.net/dhanya_kr/msxv673w/)
 1. [Flatten json object](https://jsfiddle.net/dhanya_kr/qapo8rsy/)
 1. [square root with precision](https://jsfiddle.net/dhanya_kr/uoaeL9cm/)
-1. [isSudoku-valid](https://gist.github.com/0xsven/5cea8fc8c7e794554419)   
+1. [isSudoku-valid](https://gist.github.com/0xsven/5cea8fc8c7e794554419)
+1. [Remove Duplicate Letters](https://jsfiddle.net/dhanya_kr/yqdb2r8f/)
+1. 
+1. 
+1. 
+1.    
 
 ***
 1. [Generate A Weighted Random Number](https://jsfiddle.net/err3o4vn/)
