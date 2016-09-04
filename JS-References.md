@@ -73,7 +73,7 @@ Algorithms--##
 1. [Insert Interval](https://jsfiddle.net/dhanya_kr/Lnkp2ksb/)
 1. [Wiggle Sort](https://jsfiddle.net/dhanya_kr/7dx2q4eo/)
 1. [Find Peak Element](https://jsfiddle.net/dhanya_kr/54mz1fyn/)
-1. 
+1. [Spiral Matrix](https://jsfiddle.net/dhanya_kr/hcwft5r7/)
 1. 
 1. 
 1.   
