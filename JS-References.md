@@ -31,10 +31,9 @@ Algorithms--##
 
 ***
 
-1. [minimum edit](https://jsfiddle.net/dhanya_kr/mk75za7v/)
 1. [Reconstruct Itinerary](https://jsfiddle.net/dhanya_kr/fmewfqp6/)
 1. [Walls and Gates](https://jsfiddle.net/dhanya_kr/uwzLuLx8/)
-1. [ Number of Islands](https://jsfiddle.net/dhanya_kr/jf6afsmL/)
+1. [Number of Islands](https://jsfiddle.net/dhanya_kr/jf6afsmL/)
 1. [Shortest Distance from All Buildings](https://jsfiddle.net/dhanya_kr/tzdreyrc/)
 1. [Longest Increasing Path in a Matrix](https://jsfiddle.net/dhanya_kr/9evks2mf/) 
 1. [Number of Connected Components in an Undirected Graph](https://jsfiddle.net/dhanya_kr/kffag0be/) 
@@ -114,6 +113,7 @@ Algorithms--##
 1. [urlify](https://jsfiddle.net/dhanya_kr/kLyLos8g/)
 1. [palindrome Permutation](https://jsfiddle.net/dhanya_kr/voe2k9gr/)
 1. [One Away](https://jsfiddle.net/dhanya_kr/w3uty856/)
+1. [minimum edit](https://jsfiddle.net/dhanya_kr/mk75za7v/)
 1. [String Compression](https://jsfiddle.net/dhanya_kr/bpr7cgzo/)
 1. [Rotate Matrix](https://jsfiddle.net/dhanya_kr/pemabk7z/)
 1. [zero Matrix](https://jsfiddle.net/dhanya_kr/4z98yfpj/)
