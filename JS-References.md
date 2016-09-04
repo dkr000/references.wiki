@@ -75,7 +75,7 @@ Algorithms--##
 1. [Find Peak Element](https://jsfiddle.net/dhanya_kr/54mz1fyn/)
 1. [Spiral Matrix](https://jsfiddle.net/dhanya_kr/hcwft5r7/)
 1. [Range Addition](https://jsfiddle.net/dhanya_kr/ht7oc20w/)
-1. 
+1. [Next Permutation](https://jsfiddle.net/dhanya_kr/8w5zr3hp/)
 1.   
 
 ***
