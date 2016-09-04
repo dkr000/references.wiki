@@ -71,7 +71,7 @@ Algorithms--##
 1. [Summary Ranges](https://jsfiddle.net/dhanya_kr/zp7aq0x4/)
 1. [Missing Ranges](https://jsfiddle.net/dhanya_kr/qtzov3ur/)
 1. [Insert Interval](https://jsfiddle.net/dhanya_kr/Lnkp2ksb/)
-1. 
+1. [Wiggle Sort](https://jsfiddle.net/dhanya_kr/7dx2q4eo/)
 1. 
 1. 
 1. 
