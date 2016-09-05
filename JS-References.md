@@ -103,6 +103,10 @@ Algorithms--##
 1. [Guess Number Higher or Lower](https://jsfiddle.net/dhanya_kr/w660ec72/)
 1. [Flip Game](https://jsfiddle.net/dhanya_kr/eyn0q043/)
 1. [Group Shifted Strings](https://jsfiddle.net/dhanya_kr/tf8mkgfg/)
+1. [Unique Word Abbreviation](https://jsfiddle.net/dhanya_kr/svLegsh2/)
+1. 
+1. 
+1. 
 1. 
 1.    
 
