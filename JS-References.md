@@ -100,7 +100,7 @@ Algorithms--##
 1. [isSudoku-valid](https://gist.github.com/0xsven/5cea8fc8c7e794554419)
 1. [Remove Duplicate Letters](https://jsfiddle.net/dhanya_kr/yqdb2r8f/)
 1. [Strobogrammatic Number](https://jsfiddle.net/dhanya_kr/oezba36f/)
-1. 
+1. [Guess Number Higher or Lower](https://jsfiddle.net/dhanya_kr/w660ec72/)
 1. 
 1.    
 
