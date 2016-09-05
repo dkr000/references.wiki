@@ -99,7 +99,7 @@ Algorithms--##
 1. [square root with precision](https://jsfiddle.net/dhanya_kr/uoaeL9cm/)
 1. [isSudoku-valid](https://gist.github.com/0xsven/5cea8fc8c7e794554419)
 1. [Remove Duplicate Letters](https://jsfiddle.net/dhanya_kr/yqdb2r8f/)
-1. 
+1. [Strobogrammatic Number](https://jsfiddle.net/dhanya_kr/oezba36f/)
 1. 
 1. 
 1.    
