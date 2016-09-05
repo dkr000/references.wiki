@@ -102,7 +102,7 @@ Algorithms--##
 1. [Strobogrammatic Number](https://jsfiddle.net/dhanya_kr/oezba36f/)
 1. [Guess Number Higher or Lower](https://jsfiddle.net/dhanya_kr/w660ec72/)
 1. [Flip Game](https://jsfiddle.net/dhanya_kr/eyn0q043/)
-1. 
+1. [Group Shifted Strings](https://jsfiddle.net/dhanya_kr/tf8mkgfg/)
 1. 
 1.    
 
