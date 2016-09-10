@@ -204,6 +204,7 @@ Javascript General questions##
 1. [What will be the output of the code below?](https://jsfiddle.net/dhanya_kr/xgqo9xvb/)
 1. [What will be the output of the code below?](https://jsfiddle.net/dhanya_kr/zcjftd55/)
 1. [html/js - ul-li with hover action](https://jsfiddle.net/dhanya_kr/008prk9r/)
+1. [All text in a page](https://jsfiddle.net/dhanya_kr/8h5w2s4t/)
 1. [What is undefined x 1 in JavaScript?](https://jsfiddle.net/dhanya_kr/gxx6mpg5/)  
 1. [What will be the output of the following code?](https://jsfiddle.net/dhanya_kr/kuLxu19t/)  
 1. [How do you check if an object is an array or not?](https://jsfiddle.net/dhanya_kr/5bumof4w/)  
