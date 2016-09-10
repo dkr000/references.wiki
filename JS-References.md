@@ -181,7 +181,8 @@ Javascript Basics##
 1. [this scope](https://jsfiddle.net/dhanya_kr/jffhod97/)
 1. [filter, map, reduce](https://jsfiddle.net/dhanya_kr/cshgejeq)
 1. [ajax](https://jsfiddle.net/dhanya_kr/nsLjkeaq/)
-1. [objects + inheritance](https://jsfiddle.net/dhanya_kr/rgqej2ts/)   
+1. [objects + inheritance](https://jsfiddle.net/dhanya_kr/rgqej2ts/)
+1. [customEvent](https://jsfiddle.net/dhanya_kr/krge43dd/)   
 
 ***
 1. [throllte + debounce](https://jsfiddle.net/asvg8Lg0/)
