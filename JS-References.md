@@ -214,7 +214,9 @@ Javascript General questions##
 1. [What is a “closure” in JavaScript? Provide an example](https://jsfiddle.net/dhanya_kr/8tf7epw6/1/)  
 1. [What is the drawback of creating true private methods in JavaScript?](https://jsfiddle.net/dhanya_kr/3oy51gmu/2/)  
 1. [What will be the output of the code below?](https://jsfiddle.net/dhanya_kr/k8h3f4zt/2/)
-1. [duplicate array](https://jsfiddle.net/dhanya_kr/rLydv5h8/)  
+1. [duplicate array](https://jsfiddle.net/dhanya_kr/rLydv5h8/)
+1. [shadow DOM](https://jsfiddle.net/dhanya_kr/0gqbreLo/)
+1. []()  
 
 Coding Challenge##   
 
