@@ -216,7 +216,7 @@ Javascript General questions##
 1. [What will be the output of the code below?](https://jsfiddle.net/dhanya_kr/k8h3f4zt/2/)
 1. [duplicate array](https://jsfiddle.net/dhanya_kr/rLydv5h8/)
 1. [shadow DOM](https://jsfiddle.net/dhanya_kr/0gqbreLo/)
-1. []()  
+1. [mouse - coordinates](https://jsfiddle.net/dhanya_kr/3eqahjm6/)  
 
 Coding Challenge##   
 
