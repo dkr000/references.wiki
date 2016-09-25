@@ -76,8 +76,6 @@ Algorithms--##
 1. [Range Addition](https://jsfiddle.net/dhanya_kr/ht7oc20w/)
 1. [Next Permutation](https://jsfiddle.net/dhanya_kr/8w5zr3hp/)
 1. [Ransom Note](https://jsfiddle.net/dhanya_kr/aeLbe7tz/)
-1. [Number of 1 Bits](https://jsfiddle.net/dhanya_kr/vx2hmL9e/) 
-1. []()
 1.   
 
 ***
@@ -153,7 +151,9 @@ Algorithms--##
 1. [Insertion - bit manipulation](https://jsfiddle.net/dhanya_kr/w4eLvtg4/)
 1. [bit operations in JS](https://jsfiddle.net/dhanya_kr/y725aob8/)
 1. [Power of Two/Three](https://jsfiddle.net/dhanya_kr/y8tg5ju1/)
-1.
+1. [Number of 1 Bits](https://jsfiddle.net/dhanya_kr/vx2hmL9e/) 
+1. [Reverse Bits](https://jsfiddle.net/dhanya_kr/6gq8gy47/)
+1. 
 1.
 1.    
 
