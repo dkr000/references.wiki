@@ -75,6 +75,9 @@ Algorithms--##
 1. [Spiral Matrix](https://jsfiddle.net/dhanya_kr/hcwft5r7/)
 1. [Range Addition](https://jsfiddle.net/dhanya_kr/ht7oc20w/)
 1. [Next Permutation](https://jsfiddle.net/dhanya_kr/8w5zr3hp/)
+1. [Ransom Note](https://jsfiddle.net/dhanya_kr/aeLbe7tz/)
+1. []() 
+1. []()
 1.   
 
 ***
