@@ -112,7 +112,9 @@ Algorithms--##
 1. [Compare Version Numbers](https://jsfiddle.net/dhanya_kr/sq97bq54/)
 1. [Product of Array Except Self](https://jsfiddle.net/dhanya_kr/dur84jwv/)
 1. [Course Schedule](https://jsfiddle.net/dhanya_kr/qsnobzuw/)
-1. 
+1. [Max Points on a Line](https://jsfiddle.net/dhanya_kr/sjym35sg/)
+1. []()
+1. []()
 1.    
 
 ***
