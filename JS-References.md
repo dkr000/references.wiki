@@ -111,6 +111,8 @@ Algorithms--##
 1. [Reverse Integer](https://jsfiddle.net/dhanya_kr/xc5pvqu0/)
 1. [Compare Version Numbers](https://jsfiddle.net/dhanya_kr/sq97bq54/)
 1. [Product of Array Except Self](https://jsfiddle.net/dhanya_kr/dur84jwv/)
+1. [Course Schedule](https://jsfiddle.net/dhanya_kr/qsnobzuw/)
+1. 
 1.    
 
 ***
