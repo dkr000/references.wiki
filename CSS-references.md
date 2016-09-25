@@ -30,7 +30,7 @@
     <a href="https://jsfiddle.net/dhanya_kr/bg0Lgtzq/">CSS Float + clear</a>
   </div>
   <div>
-    <a href=""></a>
+    <a href="https://jsfiddle.net/dhanya_kr/hup7z97r/">Draw US flag</a>
   </div>
   <div>
     <a href=""></a>
