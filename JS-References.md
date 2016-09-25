@@ -114,6 +114,7 @@ Algorithms--##
 1. [Course Schedule](https://jsfiddle.net/dhanya_kr/qsnobzuw/)
 1. [Max Points on a Line](https://jsfiddle.net/dhanya_kr/sjym35sg/)
 1. [Pascal's Triangle](https://jsfiddle.net/dhanya_kr/xuz8aj3y/)
+1. [Maximal Square](https://jsfiddle.net/dhanya_kr/qf75vkzt/)
 1. []()
 1.    
 
