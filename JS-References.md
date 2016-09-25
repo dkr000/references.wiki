@@ -76,7 +76,7 @@ Algorithms--##
 1. [Range Addition](https://jsfiddle.net/dhanya_kr/ht7oc20w/)
 1. [Next Permutation](https://jsfiddle.net/dhanya_kr/8w5zr3hp/)
 1. [Ransom Note](https://jsfiddle.net/dhanya_kr/aeLbe7tz/)
-1. []() 
+1. [Number of 1 Bits](https://jsfiddle.net/dhanya_kr/vx2hmL9e/) 
 1. []()
 1.   
 
