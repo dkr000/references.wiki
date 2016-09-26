@@ -24,7 +24,7 @@ Algorithms--##
 1. [Closest BST Value](https://jsfiddle.net/dhanya_kr/3q2x1ukx/)
 1. [Closest BST Values](https://jsfiddle.net/dhanya_kr/zazypdzh/)
 1. [Construct Tree from given Inorder and Preorder traversals](https://jsfiddle.net/dhanya_kr/vgomzqt5/)
-1. 
+1. [Maximum Depth of Binary Tree](https://jsfiddle.net/dhanya_kr/mzhkvaa1/)
 1. 
 1. 
 1.    
