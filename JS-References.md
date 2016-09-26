@@ -142,6 +142,7 @@ Algorithms--##
 1. [Delete Node in a Linked List](https://jsfiddle.net/dhanya_kr/2c6owzgq/)
 1. [Partition - linked list](https://jsfiddle.net/dhanya_kr/3n5zce0q/)
 1. [Sum Lists](https://jsfiddle.net/dhanya_kr/d25Lnqxy/)
+1. [Reverse Linked List](https://jsfiddle.net/dhanya_kr/35p0Lwvm/)
 1. [Palindrome - linkedlist](https://jsfiddle.net/dhanya_kr/mw8qrLvx/)
 1. [Intersection - singly linked list](https://jsfiddle.net/dhanya_kr/2x2sgvak/)
 1. [Loop Detection - circular linked list](https://jsfiddle.net/dhanya_kr/dL8foten/)
