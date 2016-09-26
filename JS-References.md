@@ -139,6 +139,7 @@ Algorithms--##
 1. [Remove Dups - unsorted linked list](https://jsfiddle.net/dhanya_kr/9qaq6mnq/)
 1. [Return Kth to Last](https://jsfiddle.net/dhanya_kr/jLjr2w0q/)
 1. [Delete Middle Node](https://jsfiddle.net/dhanya_kr/2714g4j3/)
+1. [Delete Node in a Linked List](https://jsfiddle.net/dhanya_kr/2c6owzgq/)
 1. [Partition - linked list](https://jsfiddle.net/dhanya_kr/3n5zce0q/)
 1. [Sum Lists](https://jsfiddle.net/dhanya_kr/d25Lnqxy/)
 1. [Palindrome - linkedlist](https://jsfiddle.net/dhanya_kr/mw8qrLvx/)
