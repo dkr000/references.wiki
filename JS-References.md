@@ -16,7 +16,7 @@ Algorithms--##
 1. [BST- DFS](https://jsfiddle.net/dhanya_kr/chpz1smt/)
 1. [BST- BFS](https://jsfiddle.net/dhanya_kr/a3pfqape/)
 1. [BST - Kth Smallest Element](https://jsfiddle.net/pn4cyteL/)
-1. [BST Iterator/Peeking Iterator](https://jsfiddle.net/dhanya_kr/v5jfLx07/)
+1. [BST Iterator](https://jsfiddle.net/dhanya_kr/v5jfLx07/)
 1. [BST - serialization /deserialization](https://jsfiddle.net/83vvLp57/)
 1. [BT  - serialization /deserialization](https://jsfiddle.net/hvqj50a8/)
 1. [BT Paths](https://jsfiddle.net/dhanya_kr/uvw5dnLw/)
