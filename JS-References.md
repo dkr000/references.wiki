@@ -40,7 +40,8 @@ Algorithms--##
 1. [Graph Valid Tree](https://jsfiddle.net/dhanya_kr/p1dgk7s2/)
 1. [Minimum Height Trees](https://jsfiddle.net/dhanya_kr/zqvtbgg7/)
 1. [Clone Graph](https://jsfiddle.net/dhanya_kr/xw42zfvg/)
-1. 
+1. [Search a 2D Matrix II](https://jsfiddle.net/dhanya_kr/0cLhz7po/)
+1. [Maximal Square](https://jsfiddle.net/dhanya_kr/qf75vkzt/)
 1. 
 1. 
 1. 
@@ -114,7 +115,6 @@ Algorithms--##
 1. [Course Schedule](https://jsfiddle.net/dhanya_kr/qsnobzuw/)
 1. [Max Points on a Line](https://jsfiddle.net/dhanya_kr/sjym35sg/)
 1. [Pascal's Triangle](https://jsfiddle.net/dhanya_kr/xuz8aj3y/)
-1. [Maximal Square](https://jsfiddle.net/dhanya_kr/qf75vkzt/)
 1. []()
 1.    
 
