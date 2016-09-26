@@ -171,6 +171,7 @@ Algorithms--##
 1. [Robot in a Grid](https://jsfiddle.net/dhanya_kr/tbhLr4f6/)
 1. [Coins](https://jsfiddle.net/74cmkcox/)
 1. [Check Balanced Parentheses](https://jsfiddle.net/dhanya_kr/fh65y6tz/)
+1. [Remove Invalid Parentheses](https://jsfiddle.net/dhanya_kr/qpjdrfdq/)
 1. [chemical symbols](https://jsfiddle.net/h16su4sw/)
 1. [atoi](https://jsfiddle.net/dhanya_kr/rfkt7jve/)
 1. [String with Spaces](https://jsfiddle.net/dhanya_kr/tj9rekwc/)
