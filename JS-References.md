@@ -80,6 +80,8 @@ Algorithms--##
 1. [Next Permutation](https://jsfiddle.net/dhanya_kr/8w5zr3hp/)
 1. [Ransom Note](https://jsfiddle.net/dhanya_kr/aeLbe7tz/)
 1. [Word Break](https://jsfiddle.net/dhanya_kr/tgLbuat3/)
+1. [Flatten Array](https://jsfiddle.net/dhanya_kr/8yc694re/)
+1. []()
 1.   
 
 ***
@@ -241,7 +243,9 @@ Javascript General questions##
 1. [What will be the output of the code below?](https://jsfiddle.net/dhanya_kr/k8h3f4zt/2/)
 1. [duplicate array](https://jsfiddle.net/dhanya_kr/rLydv5h8/)
 1. [shadow DOM](https://jsfiddle.net/dhanya_kr/0gqbreLo/)
-1. [mouse - coordinates](https://jsfiddle.net/dhanya_kr/3eqahjm6/)  
+1. [mouse - coordinates](https://jsfiddle.net/dhanya_kr/3eqahjm6/)
+1. [Hover display another image/title ](https://jsfiddle.net/dhanya_kr/bx8rp7ma/)
+1.   
 
 Coding Challenge##   
 
