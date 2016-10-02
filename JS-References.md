@@ -212,6 +212,7 @@ Javascript Basics##
 1. [debounce - implimentation](https://jsfiddle.net/dp3gec2r/)
 1. [Closure problems](https://jsfiddle.net/dhanya_kr/a6u52ama/)
 1. [Promise Implementation](https://jsfiddle.net/58cb392s/)
+1. [requestAnimationFrame](https://jsfiddle.net/dhanya_kr/c59nw2sk/)
 
 Javascript General questions##   
 
