@@ -189,6 +189,12 @@ Algorithms--##
 1. 
 1. 
 1. 
+1.    
+
+***
+1. [DOM tree traversal](https://jsfiddle.net/dhanya_kr/dcjo49g0/) 
+1. 
+
 
 Javascript Basics##   
 
