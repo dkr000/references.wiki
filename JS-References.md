@@ -81,7 +81,7 @@ Algorithms--##
 1. [Ransom Note](https://jsfiddle.net/dhanya_kr/aeLbe7tz/)
 1. [Word Break](https://jsfiddle.net/dhanya_kr/tgLbuat3/)
 1. [Flatten Array](https://jsfiddle.net/dhanya_kr/8yc694re/)
-1. []()
+1. [Decode Message](https://jsfiddle.net/dhanya_kr/6vwservo/)
 1.   
 
 ***
