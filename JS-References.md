@@ -187,7 +187,7 @@ Algorithms--##
 1. [oddManOut](https://jsfiddle.net/dhanya_kr/p4ts9hyz/)
 1. [findApair](https://jsfiddle.net/dhanya_kr/80702s0u/1/)
 1. [set-like data structure](https://jsfiddle.net/dhanya_kr/q8wndvnf/)
-1. 
+1. [tiny url](https://jsfiddle.net/dhanya_kr/mLvdbgup/)
 1. 
 1. 
 1. 
