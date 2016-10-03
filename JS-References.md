@@ -245,7 +245,10 @@ Javascript General questions##
 1. [shadow DOM](https://jsfiddle.net/dhanya_kr/0gqbreLo/)
 1. [mouse - coordinates](https://jsfiddle.net/dhanya_kr/3eqahjm6/)
 1. [Hover display another image/title ](https://jsfiddle.net/dhanya_kr/bx8rp7ma/)
-1.   
+1. [jump-link-same-page](https://jsfiddle.net/dhanya_kr/5w665oga/)
+1. []()
+1. []()
+  
 
 Coding Challenge##   
 
