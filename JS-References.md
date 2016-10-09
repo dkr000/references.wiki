@@ -139,7 +139,10 @@ Algorithms--##
 1. [Rotate Matrix](https://jsfiddle.net/dhanya_kr/pemabk7z/)
 1. [zero Matrix](https://jsfiddle.net/dhanya_kr/4z98yfpj/)
 1. [String Rotation](https://jsfiddle.net/dhanya_kr/h1p5ued9/)
-1. [array reorder](https://jsfiddle.net/dhanya_kr/e9y57y2p/)   
+1. [array reorder](https://jsfiddle.net/dhanya_kr/e9y57y2p/)
+1. [move-zeroes](https://jsfiddle.net/dhanya_kr/6j28cpwg/)
+1. [Roman to Integer](https://jsfiddle.net/dhanya_kr/hvhoywtq/)
+1.    
 
 ***
 1. [Sort Stack](https://jsfiddle.net/dhanya_kr/p7rn70uh/)
@@ -169,7 +172,7 @@ Algorithms--##
 1. [Power of Two/Three](https://jsfiddle.net/dhanya_kr/y8tg5ju1/)
 1. [Number of 1 Bits](https://jsfiddle.net/dhanya_kr/vx2hmL9e/) 
 1. [Reverse Bits](https://jsfiddle.net/dhanya_kr/6gq8gy47/)
-1. 
+1. [Add Binary](https://jsfiddle.net/dhanya_kr/gwvvkht3/)
 1.
 1.    
 
