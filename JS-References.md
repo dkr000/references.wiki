@@ -142,6 +142,8 @@ Algorithms--##
 1. [array reorder](https://jsfiddle.net/dhanya_kr/e9y57y2p/)
 1. [move-zeroes](https://jsfiddle.net/dhanya_kr/6j28cpwg/)
 1. [Roman to Integer](https://jsfiddle.net/dhanya_kr/hvhoywtq/)
+1. [Count and Say](https://jsfiddle.net/xe0fqthj/)
+1. []()
 1.    
 
 ***
