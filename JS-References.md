@@ -173,9 +173,9 @@ Algorithms--##
 1. [bit operations in JS](https://jsfiddle.net/dhanya_kr/y725aob8/)
 1. [Power of Two/Three](https://jsfiddle.net/dhanya_kr/y8tg5ju1/)
 1. [Number of 1 Bits](https://jsfiddle.net/dhanya_kr/vx2hmL9e/) 
-1. [Reverse Bits](https://jsfiddle.net/dhanya_kr/6gq8gy47/)
-1. [Add Binary](https://jsfiddle.net/dhanya_kr/gwvvkht3/)
-1.
+1. [Reverse Bits](https://jsfiddle.net/dhanya_kr/6gq8gy47/) 
+1. [Add Binary](https://jsfiddle.net/dhanya_kr/gwvvkht3/) 
+1. 
 1.    
 
 ***
