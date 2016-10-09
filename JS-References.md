@@ -8,7 +8,8 @@ Algorithms--##
 1. [insertion Sort](https://jsfiddle.net/dhanya_kr/zaauotzo/)
 1. [selectionSort](https://jsfiddle.net/dhanya_kr/u856cjpv/)
 1. [heapsort](https://jsfiddle.net/dhanya_kr/2vq6amqj/)
-1. [merge two sorted array](https://jsfiddle.net/dhanya_kr/Lfo16Lsz/)   
+1. [merge two sorted array](https://jsfiddle.net/dhanya_kr/Lfo16Lsz/) 
+1. [Sort Colors](https://jsfiddle.net/dhanya_kr/kqb314dm/)   
 
 ***
 
@@ -84,6 +85,7 @@ Algorithms--##
 1. [Word Break](https://jsfiddle.net/dhanya_kr/tgLbuat3/)
 1. [Flatten Array](https://jsfiddle.net/dhanya_kr/8yc694re/)
 1. [Decode Message](https://jsfiddle.net/dhanya_kr/6vwservo/)
+1. [Simplify Path](https://jsfiddle.net/dhanya_kr/fc70kwau/)
 1.   
 
 ***
