@@ -146,6 +146,7 @@ Algorithms--##
 1. [Count and Say](https://jsfiddle.net/dhanya_kr/xe0fqthj/1/)
 1. [Best Time to Buy and Sell Stock](https://jsfiddle.net/dhanya_kr/jfor3wfx/)
 1. [Meeting Rooms](https://jsfiddle.net/dhanya_kr/tm8qntm2/)
+1. [Excel Sheet Column Title](https://jsfiddle.net/dhanya_kr/sxzr7nfs/)
 1.    
 
 ***
