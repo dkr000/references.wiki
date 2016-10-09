@@ -27,7 +27,7 @@ Algorithms--##
 1. [BT Maximum Depth](https://jsfiddle.net/dhanya_kr/mzhkvaa1/)
 1. [BT Level Order Traversal](https://jsfiddle.net/dhanya_kr/7mervz15/)
 1. [BST Lowest Common Ancestor](https://jsfiddle.net/dhanya_kr/3cpbopov/)
-1. [BST Inorder Successor](https://jsfiddle.net/dhanya_kr/4hnfkpyq/)
+1. [BST Inorder Successor](https://jsfiddle.net/dhanya_kr/4hnfkpyq/) 
 1  [BST Validate](https://jsfiddle.net/dhanya_kr/Laj0zzed/)
 1.    
 
