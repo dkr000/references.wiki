@@ -91,6 +91,7 @@ Algorithms--##
 1. [H-Index](https://jsfiddle.net/dhanya_kr/cj4urg87/) 
 1. [Find the Celebrity](https://jsfiddle.net/dhanya_kr/rgdkgfzy/)
 1. [Increasing Triplet Subsequence](https://jsfiddle.net/dhanya_kr/nrvf1gLa/)
+1. [Word Ladder](https://jsfiddle.net/dhanya_kr/etrn4357/)
 1.   
 
 ***
