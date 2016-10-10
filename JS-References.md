@@ -87,7 +87,8 @@ Algorithms--##
 1. [Decode Message](https://jsfiddle.net/dhanya_kr/6vwservo/)
 1. [Simplify Path](https://jsfiddle.net/dhanya_kr/fc70kwau/)
 1. [Letter Combinations of a Phone Number](https://jsfiddle.net/dhanya_kr/ejj89bvr/)
-1. [Minimum Size Subarray Sum](https://jsfiddle.net/dhanya_kr/uebgog3v/) 
+1. [Minimum Size Subarray Sum](https://jsfiddle.net/dhanya_kr/uebgog3v/)
+1. [H-Index](https://jsfiddle.net/dhanya_kr/cj4urg87/) 
 1. 
 1.   
 
