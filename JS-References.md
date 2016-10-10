@@ -131,6 +131,7 @@ Algorithms--##
 1. [Pascal's Triangle](https://jsfiddle.net/dhanya_kr/xuz8aj3y/)
 1. [Shuffle cards](https://jsfiddle.net/dhanya_kr/zuLgkta5/)
 1. [Remove Duplicates from Sorted Array II](https://jsfiddle.net/dhanya_kr/nfftLy86/)
+1. [Decode Ways](https://jsfiddle.net/dhanya_kr/okwda2he/)
 1.    
 
 ***
