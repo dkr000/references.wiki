@@ -130,7 +130,7 @@ Algorithms--##
 1. [Max Points on a Line](https://jsfiddle.net/dhanya_kr/sjym35sg/)
 1. [Pascal's Triangle](https://jsfiddle.net/dhanya_kr/xuz8aj3y/)
 1. [Shuffle cards](https://jsfiddle.net/dhanya_kr/zuLgkta5/)
-1. 
+1. [Remove Duplicates from Sorted Array II](https://jsfiddle.net/dhanya_kr/nfftLy86/)
 1.    
 
 ***
