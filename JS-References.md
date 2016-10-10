@@ -90,6 +90,7 @@ Algorithms--##
 1. [Minimum Size Subarray Sum](https://jsfiddle.net/dhanya_kr/uebgog3v/)
 1. [H-Index](https://jsfiddle.net/dhanya_kr/cj4urg87/) 
 1. [Find the Celebrity](https://jsfiddle.net/dhanya_kr/rgdkgfzy/)
+1. [Increasing Triplet Subsequence](https://jsfiddle.net/dhanya_kr/nrvf1gLa/)
 1.   
 
 ***
