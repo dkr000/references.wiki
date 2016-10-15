@@ -136,6 +136,7 @@ Algorithms--##
 1. [Remove Duplicates from Sorted Array II](https://jsfiddle.net/dhanya_kr/nfftLy86/)
 1. [Decode Ways](https://jsfiddle.net/dhanya_kr/okwda2he/)
 1. [Integer to English Words](https://jsfiddle.net/dhanya_kr/pv53mgzw/)
+1. [Regular Expression Matching](https://jsfiddle.net/dhanya_kr/p6jzceh9/)
 1.    
 
 ***
