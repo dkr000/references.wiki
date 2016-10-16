@@ -34,6 +34,8 @@ Algorithms--##
 1. [First Bad Version](https://jsfiddle.net/dhanya_kr/6fq75oxy/)
 1. [Implement Trie (Prefix Tree)](https://jsfiddle.net/dhanya_kr/whv4efzo/)
 1. [Add and Search Word - Data structure design](https://jsfiddle.net/dhanya_kr/x8omszys/)
+1. [Merge K Sorted Lists](https://jsfiddle.net/dhanya_kr/cosgzpL7/)
+1. [Merge Two Sorted Lists](https://jsfiddle.net/dhanya_kr/h9mL7Lym/)
 1.    
 
 ***
