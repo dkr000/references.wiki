@@ -134,6 +134,7 @@ Algorithms--##
 1. [Compare Version Numbers](https://jsfiddle.net/dhanya_kr/sq97bq54/)
 1. [Product of Array Except Self](https://jsfiddle.net/dhanya_kr/dur84jwv/)
 1. [Course Schedule](https://jsfiddle.net/dhanya_kr/qsnobzuw/)
+1. [Course Schedule II](https://jsfiddle.net/dhanya_kr/ap51ukxv/)
 1. [Max Points on a Line](https://jsfiddle.net/dhanya_kr/sjym35sg/)
 1. [Pascal's Triangle](https://jsfiddle.net/dhanya_kr/xuz8aj3y/)
 1. [Shuffle cards](https://jsfiddle.net/dhanya_kr/zuLgkta5/)
