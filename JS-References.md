@@ -147,6 +147,7 @@ Algorithms--##
 1. [Minimum Window Substring](https://jsfiddle.net/dhanya_kr/x5qvcyyy/)
 1. [Subsets / Subsets II](https://jsfiddle.net/dhanya_kr/tkt6rkej/)
 1. [Group Anagrams](https://jsfiddle.net/dhanya_kr/h0ghzf9w/)
+1. [Alien Dictionary](https://jsfiddle.net/dhanya_kr/bg4vs0b4/)
 1.    
 
 ***
