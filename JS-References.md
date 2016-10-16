@@ -202,6 +202,7 @@ Algorithms--##
 1. [Insertion - bit manipulation](https://jsfiddle.net/dhanya_kr/w4eLvtg4/)
 1. [bit operations in JS](https://jsfiddle.net/dhanya_kr/y725aob8/)
 1. [Power of Two/Three](https://jsfiddle.net/dhanya_kr/y8tg5ju1/)
+1. [Pow(x, n)](https://jsfiddle.net/dhanya_kr/cqrm4pcy/)
 1. [Number of 1 Bits](https://jsfiddle.net/dhanya_kr/vx2hmL9e/) 
 1. [Reverse Bits](https://jsfiddle.net/dhanya_kr/6gq8gy47/) 
 1. [Add Binary](https://jsfiddle.net/dhanya_kr/gwvvkht3/) 
