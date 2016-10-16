@@ -99,6 +99,7 @@ Algorithms--##
 1. [Increasing Triplet Subsequence](https://jsfiddle.net/dhanya_kr/nrvf1gLa/)
 1. [Word Ladder](https://jsfiddle.net/dhanya_kr/etrn4357/)
 1. [Text Justification](https://jsfiddle.net/dhanya_kr/yuw8vhp7/)
+1. [Search in Rotated Sorted Array](https://jsfiddle.net/dhanya_kr/md2551kp/)
 1.   
 
 ***
