@@ -264,6 +264,7 @@ Javascript Basics##
 1. [Closure problems](https://jsfiddle.net/dhanya_kr/a6u52ama/)
 1. [Promise Implementation](https://jsfiddle.net/58cb392s/)
 1. [requestAnimationFrame](https://jsfiddle.net/dhanya_kr/c59nw2sk/)
+1. [Implement Emitter](https://jsfiddle.net/dhanya_kr/ufpoyovd/)
 
 Javascript General questions##   
 
