@@ -68,6 +68,7 @@ Algorithms--##
 1. [Prime Factors](https://jsfiddle.net/dhanya_kr/wprrq0ro/)
 1. [Greatest Common Divisor](https://jsfiddle.net/dhanya_kr/evstxenc/)
 1. [check palindrome](https://jsfiddle.net/dhanya_kr/2su0ky3f/)
+1. [Find all distinct palindromic sub-strings of a given string](https://jsfiddle.net/dhanya_kr/g5zz7bfr/)
 1. [Permutations](https://jsfiddle.net/dhanya_kr/ksLqntxj/)
 1. [combinations](https://jsfiddle.net/dhanya_kr/frv46Lkz/)
 1. [Multiply two integers](https://jsfiddle.net/hkkxa0x6/)
