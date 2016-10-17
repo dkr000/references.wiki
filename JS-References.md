@@ -36,6 +36,7 @@ Algorithms--##
 1. [Add and Search Word - Data structure design](https://jsfiddle.net/dhanya_kr/x8omszys/)
 1. [Merge K Sorted Lists](https://jsfiddle.net/dhanya_kr/cosgzpL7/)
 1. [Merge Two Sorted Lists](https://jsfiddle.net/dhanya_kr/h9mL7Lym/)
+1. [Populating Next Right Pointers in Each Node II](https://jsfiddle.net/dhanya_kr/akcmpkq0/)
 1.    
 
 ***
