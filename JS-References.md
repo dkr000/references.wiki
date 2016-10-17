@@ -31,6 +31,7 @@ Algorithms--##
 1. [BT Maximum Depth](https://jsfiddle.net/dhanya_kr/mzhkvaa1/)
 1. [BT Level Order Traversal](https://jsfiddle.net/dhanya_kr/7mervz15/)
 1. [BT Sum of Left Leaves](https://jsfiddle.net/dhanya_kr/m5bt5twq/)
+1. [BT - Vertical Order Traversal](https://jsfiddle.net/dhanya_kr/d0cmox46/)
 1. [First Bad Version](https://jsfiddle.net/dhanya_kr/6fq75oxy/)
 1. [Implement Trie (Prefix Tree)](https://jsfiddle.net/dhanya_kr/whv4efzo/)
 1. [Add and Search Word - Data structure design](https://jsfiddle.net/dhanya_kr/x8omszys/)
