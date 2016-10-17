@@ -134,6 +134,7 @@ Algorithms--##
 1. [Moving Average from Data Stream](https://jsfiddle.net/dhanya_kr/qe28x4km/)
 1. [Logger Rate Limiter](https://jsfiddle.net/dhanya_kr/5ww7272k/)
 1. [Paint Fence](https://jsfiddle.net/dhanya_kr/rnLpusyk/)
+1. [Paint House II](https://jsfiddle.net/dhanya_kr/5nfvra2w/)
 1. [Reverse Integer](https://jsfiddle.net/dhanya_kr/xc5pvqu0/)
 1. [Compare Version Numbers](https://jsfiddle.net/dhanya_kr/sq97bq54/)
 1. [Product of Array Except Self](https://jsfiddle.net/dhanya_kr/dur84jwv/)
