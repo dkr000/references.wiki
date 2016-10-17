@@ -101,6 +101,7 @@ Algorithms--##
 1. [Text Justification](https://jsfiddle.net/dhanya_kr/yuw8vhp7/)
 1. [Search in Rotated Sorted Array](https://jsfiddle.net/dhanya_kr/md2551kp/)
 1. [The Skyline Problem](https://jsfiddle.net/dhanya_kr/83b1ff0m/)
+1. [Expression Add Operators](https://jsfiddle.net/dhanya_kr/8fworuvh/)
 1.   
 
 ***
