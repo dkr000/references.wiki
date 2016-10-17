@@ -110,6 +110,7 @@ Algorithms--##
 1. [4sum](https://jsfiddle.net/dhanya_kr/md4vnt2d/)
 1. [3Sum](https://jsfiddle.net/dhanya_kr/3a8zkqdz/)
 1. [3Sum Smaller](https://jsfiddle.net/dhanya_kr/fwqL53pc/)
+1. [Combination Sum IV](https://jsfiddle.net/dhanya_kr/nL24r00t/)
 1. [Sum of two/Sum Finder](https://jsfiddle.net/dhanya_kr/7op59qLr/)
 1. [Largest Sum](https://jsfiddle.net/dhanya_kr/5LdLfjx5/)
 1. [remove Duplicate in an Array](https://jsfiddle.net/dhanya_kr/kw8wpbkr/)
