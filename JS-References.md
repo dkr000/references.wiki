@@ -54,7 +54,7 @@ Algorithms--##
 1. [Search a 2D Matrix II](https://jsfiddle.net/dhanya_kr/0cLhz7po/)
 1. [Maximal Square](https://jsfiddle.net/dhanya_kr/qf75vkzt/)
 1. [Word Search](https://jsfiddle.net/dhanya_kr/rm8h0cf2/)
-1. 
+1. [Sparse Matrix Multiplication](https://jsfiddle.net/dhanya_kr/bz24du5d/)
 1. 
 1.   
 
