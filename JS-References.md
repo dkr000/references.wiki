@@ -152,6 +152,7 @@ Algorithms--##
 1. [Subsets / Subsets II](https://jsfiddle.net/dhanya_kr/tkt6rkej/)
 1. [Group Anagrams](https://jsfiddle.net/dhanya_kr/h0ghzf9w/)
 1. [Alien Dictionary](https://jsfiddle.net/dhanya_kr/bg4vs0b4/)
+1. [Split Array Largest Sum](https://jsfiddle.net/dhanya_kr/6bmqnLn5/)
 1.    
 
 ***
