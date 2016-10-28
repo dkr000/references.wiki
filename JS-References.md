@@ -106,6 +106,8 @@ Algorithms--##
 1. [The Skyline Problem](https://jsfiddle.net/dhanya_kr/83b1ff0m/)
 1. [Expression Add Operators](https://jsfiddle.net/dhanya_kr/8fworuvh/)
 1. [Move all zeroes to end of array](https://jsfiddle.net/dhanya_kr/kzgk8y5u/)
+1. [find Extra element in an array](https://jsfiddle.net/dhanya_kr/t7qgm4q8/)
+1. [missing number in an array](https://jsfiddle.net/dhanya_kr/z82qnmkc/)
 1.   
 
 ***
