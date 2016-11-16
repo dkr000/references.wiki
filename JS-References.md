@@ -221,7 +221,7 @@ Algorithms--##
 1. [Number of 1 Bits](https://jsfiddle.net/dhanya_kr/vx2hmL9e/) 
 1. [Reverse Bits](https://jsfiddle.net/dhanya_kr/6gq8gy47/) 
 1. [Add Binary](https://jsfiddle.net/dhanya_kr/gwvvkht3/) 
-1. 
+1. [find the difference in an unsorted array, xor](https://jsfiddle.net/dhanya_kr/fybhscc2/)
 1.    
 
 ***
