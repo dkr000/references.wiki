@@ -108,7 +108,7 @@ Algorithms--##
 1. [Move all zeroes to end of array](https://jsfiddle.net/dhanya_kr/kzgk8y5u/)
 1. [find Extra element in an array](https://jsfiddle.net/dhanya_kr/t7qgm4q8/)
 1. [missing number in an array](https://jsfiddle.net/dhanya_kr/z82qnmkc/)
-1.   
+1. [Minimum element in a sorted rotated array](https://jsfiddle.net/dhanya_kr/x1e0808L/)  
 
 ***
 1. [4sum](https://jsfiddle.net/dhanya_kr/md4vnt2d/)
